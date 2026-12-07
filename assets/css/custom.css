@@ -6,6 +6,14 @@
 .ar-article figure img { max-width: 100%; height: auto; border-radius: .375rem; }
 .ar-article figcaption { font-size: .9rem; opacity: .75; }
 .ar-article blockquote { border-inline-start: 4px solid currentColor; border-inline-end: 0; padding-inline: 1rem; font-style: normal; }
+.ar-article .note { font-size: .92rem; opacity: .75; }
+.ar-article .transcript p { margin: .7rem 0; }
+.ar-article .speaker { font-weight: 700; }
+.ar-article .speaker.host { opacity: .7; }
+.ar-article .clarify { background: rgb(100 116 139 / .12); border-inline-start: 4px solid #c8102e; border-radius: .375rem; padding: .625rem .875rem; }
+.ar-article details { margin: 1.5rem 0; border: 1px solid rgb(148 163 184 / .5); border-radius: .5rem; padding: .5rem .875rem; }
+.ar-article details summary { cursor: pointer; font-weight: 700; }
+.ar-article details .en { text-align: left; }
 
 /* ------------------------------------------------------------------
    List pages: Publications, Commentary, Talks, Media (section list.html layouts)

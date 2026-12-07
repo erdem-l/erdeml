@@ -17,11 +17,9 @@ og_description: "لماذا يتصاعد التوتر العسكري في الق
 author_meta: "إردم لامازابوف (Erdem Lamazhapov)"
 byline: "إردم لامازابوف <span class=\"en\">(Erdem Lamazhapov)</span> · عضو شبكة الدفاع والأمن في أمريكا الشمالية والقطب الشمالي (NAADSN) وباحث في معهد فريتيوف نانسن · 7 ديسمبر 2026"
 published_time: "2026-12-07"
-# Main image: loaded eagerly and used as the social-sharing image
-lead_image: "aljazeera-2026-12-07-1-erdem-lamazhapov-live-oslo.jpg"
+# Main image (first picture on the page): loaded eagerly and used as the social-sharing image
+lead_image: "aljazeera-2026-12-07-2-arctic-studio-icebreaker.jpg"
 ---
-{{< ar-figure src="aljazeera-2026-12-07-1-erdem-lamazhapov-live-oslo.jpg" w="1327" h="684" alt="إردم لامازابوف على الهواء مباشرة من أوسلو في برنامج حصاد اليوم على قناة الجزيرة" caption="على الهواء مباشرة من أوسلو في برنامج «حصاد اليوم»، 7 ديسمبر 2026. (لقطة شاشة: الجزيرة)" >}}
-
 <p>استضافني برنامج <strong>«حصاد اليوم»</strong> على <strong>قناة الجزيرة</strong> مساء الاثنين 7 ديسمبر 2026 من أوسلو، للحديث عن التنافس المتصاعد بين <strong>روسيا وحلف الناتو في القطب الشمالي</strong>. جاءت المقابلة في يوم حذّرت فيه وزارة الخارجية الروسية من أن تكثيف النشاط العسكري للناتو في المنطقة يهدد أمن روسيا ويزيد مخاطر الحوادث غير المقصودة، وبعد أيام من إنزال كاسحة الجليد النووية الروسية «لينينغراد» إلى المياه في سانت بطرسبورغ.</p>
 
 <h2>أبرز النقاط</h2>

@@ -2,6 +2,8 @@
 title: "CNARC Fellowship Report: China’s Arctic Policy and Its Reception by the Arctic States"
 summary: One-month CNARC fellowship at the Center for Polar and Ocean Studies, Tongji University, Shanghai (April 2025), including 20 semi-structured interviews with Chinese academics and experts.
 date: 2025-04-30
+aliases:
+  - /publication/lamazhapov-cnarc-fellowship-2025/
 authors:
   - admin
 tags:

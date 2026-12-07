@@ -66,3 +66,52 @@
   from = "/teaching/"
   to = "/"
   status = 301
+
+# Files that moved with their pages when the site was reorganised
+# (the pages themselves redirect through Hugo aliases). Not forced, so a
+# file that still exists at the old path is served as before.
+[[redirects]]
+  from = "/post/dagsavisen2022/*"
+  to = "/commentary/dagsavisen2022/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/post/vaartland2022/*"
+  to = "/commentary/vaartland2022/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/post/kampen-gronland-2026/*"
+  to = "/commentary/kampen-gronland-2026/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/publication/lamazhapov-chinas-2023/*"
+  to = "/commentary/lamazhapov-chinas-2023/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/event/101026/*"
+  to = "/media/101026/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/event/220826/*"
+  to = "/media/220826/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/post/histkj/*"
+  to = "/media/histkj/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/publication/lamazhapov-freezer-2026/lamazhapov-freezer-2026.pdf"
+  to = "/uploads/lamazhapov-freezer-2026.pdf"
+  status = 301
+
+# Removed image that was the page's sharing image; link previews may still point at it
+[[redirects]]
+  from = "/ar/aljazeera-arctic-russia-nato-2026-12-07/aljazeera-2026-12-07-1-erdem-lamazhapov-live-oslo.jpg"
+  to = "/ar/aljazeera-arctic-russia-nato-2026-12-07/aljazeera-2026-12-07-2-arctic-studio-icebreaker.jpg"
+  status = 301

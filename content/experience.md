@@ -16,7 +16,6 @@ education:
   - period: 2021 – present
     title: PhD in Political Science, University of Oslo
     details:
-      - "Thesis: *Great Undertaking of the Nation: The Arctic and China’s Global Great Power Status*"
       - "Supervisors: Olav Schram Stokke and Iver B. Neumann"
   - period: 2018 – 2020
     title: MPhil in Peace and Conflict Studies, University of Oslo
@@ -45,7 +44,6 @@ teaching:
 
 forthcoming:
   - "“Icebreakers as status symbols: US icebreaker acquisition and great power status seeking in the polar regions”, book chapter (forthcoming)."
-  - "“The legitimacy of China in US Arctic discourses and negative recognition of China’s great power status”, *Cambridge Review of International Affairs* (major revisions)."
 
 awards:
   - period: 2013

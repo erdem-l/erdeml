@@ -45,7 +45,6 @@ teaching:
 
 forthcoming:
   - "“Icebreakers as status symbols: US icebreaker acquisition and great power status seeking in the polar regions”, book chapter (forthcoming)."
-  - "“The legitimacy of China in US Arctic discourses and negative recognition of China’s great power status”, *Cambridge Review of International Affairs* (major revisions)."
 
 awards:
   - period: 2013

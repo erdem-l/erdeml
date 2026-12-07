@@ -77,3 +77,13 @@
 .el-langs dt, .el-langs dd { margin: 0 !important; padding: 0 !important; line-height: 1.5; }
 .el-langs dt { font-weight: 600; opacity: .7; }
 @media (max-width: 480px) { .el-langs { grid-template-columns: 1fr; gap: 0; } .el-langs dd { margin-bottom: .75rem !important; } }
+
+/* Web CV (layouts/cv/single.html) */
+.el-cv-contact { font-size: .95rem; margin: .5rem 0 0; }
+.el-cv-row { display: grid; grid-template-columns: 8.5rem 1fr; gap: .75rem; }
+.el-cv-period { font-size: .9rem; opacity: .65; white-space: nowrap; padding-top: .05rem; }
+.el-cv-details { list-style: disc; margin: .25rem 0 0 1.1rem; padding: 0; font-size: .95rem; opacity: .9; }
+.el-cv-details li { margin: .15rem 0; }
+.el-cv-sub { font-size: 1rem; font-weight: 600; margin: 1.25rem 0 .6rem; }
+.el-cv .el-langs { margin: 0 !important; }
+@media (max-width: 480px) { .el-cv-row { grid-template-columns: 1fr; gap: 0; } }

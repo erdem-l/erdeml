@@ -1,0 +1,80 @@
+{{ define "main" }}
+{{- /* Web CV. Hand-written parts come from content/experience.md;
+       publications, commentary, talks and media are pulled from their sections. */ -}}
+{{- $p := . -}}
+{{- $pubs := (site.GetPage "/publication").Pages.ByDate.Reverse -}}
+{{- $groups := (site.GetPage "/publication").Params.groups -}}
+{{- $commentary := (site.GetPage "/commentary").Pages.ByDate.Reverse -}}
+{{- $talks := (where (site.GetPage "/event").Pages "Date" "<" now).ByDate.Reverse -}}
+{{- $media := (site.GetPage "/media").Pages.ByDate.Reverse -}}
+<div class="el-page el-cv">
+  <header class="el-head">
+    <h1>Erdem Lamazhapov</h1>
+    {{ range .Params.position }}<p class="el-subtitle">{{ . | markdownify }}</p>{{ end }}
+    <p class="el-cv-contact"><a href="mailto:elamazhapov@fni.no">elamazhapov@fni.no</a> · <a href="https://orcid.org/0000-0002-1501-9615" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?user=A12HfR4AAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="{{ "uploads/resume.pdf" | relURL }}">Download CV (PDF)</a></p>
+  </header>
+
+  <nav class="el-toc" aria-label="Sections">
+    <a href="#education">Education</a>
+    <a href="#appointments">Appointments</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#publications">Publications <span class="el-count">{{ len $pubs }}</span></a>
+    <a href="#commentary">Commentary <span class="el-count">{{ len $commentary }}</span></a>
+    <a href="#talks">Talks <span class="el-count">{{ len $talks }}</span></a>
+    <a href="#media">Media <span class="el-count">{{ len $media }}</span></a>
+    <a href="#languages">Languages</a>
+  </nav>
+
+
+  <section class="el-group"><h2 id="education">Education</h2>{{ partial "erdem/cv-rows" .Params.education }}</section>
+  <section class="el-group"><h2 id="appointments">Appointments and affiliations</h2>{{ partial "erdem/cv-rows" .Params.appointments }}</section>
+  <section class="el-group"><h2 id="teaching">Teaching</h2>{{ partial "erdem/cv-rows" .Params.teaching }}</section>
+
+  <section class="el-group">
+    <h2 id="publications">Publications</h2>
+    {{ range $groups }}
+      {{ $g := . }}
+      {{ with where $pubs "Params.publication_types" "intersect" $g.types }}
+      <h3 class="el-cv-sub">{{ $g.title }}</h3>
+      <ul class="el-list">{{ range . }}{{ partial "erdem/citation" . }}{{ end }}</ul>
+      {{ end }}
+    {{ end }}
+    {{ with .Params.forthcoming }}
+    <h3 class="el-cv-sub">Forthcoming and under review</h3>
+    <ul class="el-list">{{ range . }}<li class="el-item">{{ . | markdownify }}</li>{{ end }}</ul>
+    {{ end }}
+  </section>
+
+  <section class="el-group">
+    <h2 id="commentary">Op-eds and commentary</h2>
+    <ul class="el-list">{{ range $commentary }}{{ partial "erdem/commentary-item" . }}{{ end }}</ul>
+  </section>
+
+  <section class="el-group">
+    <h2 id="talks">Talks and presentations</h2>
+    {{ range $talks.GroupByDate "2006" }}
+    <h3 class="el-cv-sub">{{ .Key }}</h3>
+    <ul class="el-list">{{ range .Pages }}{{ partial "erdem/talk-item" . }}{{ end }}</ul>
+    {{ end }}
+  </section>
+
+  <section class="el-group">
+    <h2 id="media">Media appearances</h2>
+    {{ range $media.GroupByDate "2006" }}
+    <h3 class="el-cv-sub">{{ .Key }}</h3>
+    <ul class="el-list">{{ range .Pages }}{{ partial "erdem/media-item" . }}{{ end }}</ul>
+    {{ end }}
+  </section>
+
+  {{ with .Params.awards }}
+  <section class="el-group"><h2 id="awards">Awards</h2>{{ partial "erdem/cv-rows" . }}</section>
+  {{ end }}
+
+  <section class="el-group">
+    <h2 id="languages">Languages</h2>
+    <dl class="el-langs">
+      {{ range .Params.languages }}<dt>{{ .level }}</dt><dd>{{ .text }}</dd>{{ end }}
+    </dl>
+  </section>
+</div>
+{{ end }}

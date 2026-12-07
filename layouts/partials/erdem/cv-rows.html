@@ -1,0 +1,12 @@
+{{- /* CV rows: list of {period, title, details}. */ -}}
+<ul class="el-list">
+  {{ range . }}
+  <li class="el-item el-cv-row">
+    <span class="el-cv-period">{{ .period }}</span>
+    <div>
+      <span class="el-title">{{ .title | markdownify }}</span>
+      {{ with .details }}<ul class="el-cv-details">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+    </div>
+  </li>
+  {{ end }}
+</ul>

@@ -3,7 +3,7 @@
 {{- $img := $.Page.Resources.GetMatch $src -}}
 {{- if $img -}}
 <figure>
-  <img src="{{ $img.RelPermalink }}" width="{{ .Get "w" }}" height="{{ .Get "h" }}" alt="{{ .Get "alt" }}"{{ if ne $src "aljazeera2-2026-10-16-1-interview-with-anchor.jpg" }} loading="lazy"{{ end }}>
+  <img src="{{ $img.RelPermalink }}" width="{{ .Get "w" }}" height="{{ .Get "h" }}" alt="{{ .Get "alt" }}"{{ if ne $src ($.Page.Params.lead_image | default "aljazeera2-2026-10-16-1-interview-with-anchor.jpg") }} loading="lazy"{{ end }}>
   <figcaption>{{ .Get "caption" | safeHTML }}</figcaption>
 </figure>
 {{- else -}}

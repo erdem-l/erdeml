@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "inLanguage": "ar",
+  "headline": "روسيا والناتو في القطب الشمالي: النص الكامل لمقابلتي على قناة الجزيرة",
+  "datePublished": "2026-12-07",
+  "image": [
+    "https://erdem.no/ar/aljazeera-arctic-russia-nato-2026-12-07/aljazeera-2026-12-07-1-erdem-lamazhapov-live-oslo.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Erdem Lamazhapov",
+    "alternateName": "إردم لامازابوف",
+    "affiliation": [
+      {"@type": "Organization", "name": "Fridtjof Nansen Institute"},
+      {"@type": "Organization", "name": "North American and Arctic Defence and Security Network (NAADSN)"}
+    ]
+  },
+  "about": ["Arctic security", "Russia", "NATO", "Arctic Sentry", "Northern Sea Route", "Kola Peninsula", "Nuclear icebreaker Leningrad"],
+  "mentions": [{"@type": "TVSeries", "name": "حصاد اليوم", "productionCompany": {"@type": "Organization", "name": "Al Jazeera"}}]
+}

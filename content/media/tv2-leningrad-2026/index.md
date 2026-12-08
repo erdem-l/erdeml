@@ -16,7 +16,7 @@ featured: false
 summary: "Interviewed by TV 2 (Snorre Schjønberg) on Russia's new nuclear icebreaker Leningrad, the Northern Sea Route and what more shipping along it means for Norway (in Norwegian)."
 description: "TV 2 article by Snorre Schjønberg on Russia's new nuclear icebreaker Leningrad and the Northern Sea Route, quoting Erdem Lamazhapov (Fridtjof Nansen Institute), 8 December 2026."
 ---
-Article by Snorre Schjønberg on the launch of Russia's nuclear icebreaker *Leningrad* and Russia's push to expand traffic on the Northern Sea Route, with comments from Erdem Lamazhapov and naval researcher Tor Ivar Strømmen (Royal Norwegian Naval Academy).
+Article by Snorre Schjønberg on the launch of Russia's nuclear icebreaker *Leningrad* and Russia's push to expand traffic on the Northern Sea Route, with comments from Erdem Lamazhapov.
 
 Topics: the role of nuclear icebreakers in Russia's Arctic strategy, why cargo volumes are behind the original targets, the cost of the fleet, and concerns from the Norwegian Coastal Administration about shadow-fleet ships and hybrid threats along Norway's coast.
 

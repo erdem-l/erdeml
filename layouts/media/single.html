@@ -14,7 +14,7 @@
     {{ with .Params.media_kind }}<dt>Format</dt><dd>{{ . }}</dd>{{ end }}
     <dt>Date</dt><dd><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></dd>
     {{ with $lang }}<dt>Language</dt><dd>{{ . }}</dd>{{ end }}
-    {{ with $ext }}<dt>Source</dt><dd><a href="{{ . }}" target="_blank" rel="noopener">{{ (urls.Parse .).Host | strings.TrimPrefix "www." }}</a></dd>{{ end }}
+    {{ with $ext }}<dt>Link</dt><dd><a href="{{ . }}" target="_blank" rel="noopener">{{ (urls.Parse .).Host | strings.TrimPrefix "www." }}</a></dd>{{ end }}
     {{ with .Resources.GetMatch "*.pdf" }}<dt>PDF</dt><dd><a href="{{ .RelPermalink }}" target="_blank" rel="noopener">{{ .Name }}</a></dd>{{ end }}
     {{ with .Params.arabic_summary }}<dt>Write-up</dt><dd><a href="{{ . | relURL }}">Arabic summary of the interview</a></dd>{{ end }}
   </dl>

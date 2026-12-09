@@ -4,7 +4,7 @@ title_en: "More traffic on the Northern Sea Route"
 outlet: "NRK Nordnytt"
 media_kind: "TV"
 language: "nb"
-event_url: "https://tv.nrk.no/serie/distriktsnyheter-nordnytt/sesong/202612/episode/DKTR98120826"
+event_url: "https://tv.nrk.no/se?v=DKTR98120826&t=190s"
 date: '2026-12-08T18:45:00Z'
 all_day: true
 publishDate: '2026-12-08T00:00:00Z'

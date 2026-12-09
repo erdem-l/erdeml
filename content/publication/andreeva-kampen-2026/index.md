@@ -20,6 +20,10 @@ links:
 description: "Grønland har igjen verdens blikk rettet mot seg. I to hundre år har flere land villet erobre Grønland på grunn av landets ressurser og strategiske…"
 ---
 
+## Recognition
+
+Purchased by Arts Council Norway (Kulturrådet) through its selective purchasing scheme for new Norwegian non-fiction (innkjøpsordningen for ny norsk sakprosa): 623 copies of the print edition and 150 e-book licences for Norwegian libraries (December 2026).
+
 ## Reviews
 
 > Den nyeste utgivelsen i «Smart fort»-serien handler om nasjonen Kalaallit Nunaat, som vi kaller Grønland, og alle andre land som har siklet på den store øya. Her er Donald Trump slett ikke førstemann. Den norske presten Hans Egede innledet i 1721 den moderne koloniseringen da han etablerte en dansk-norsk misjon og handelsstasjon, mens USA for første gang undersøkte muligheten å kjøpe øya i 1867. Et konkret tilbud kom på bordet i 1946, i mellomtiden ble Øst-Grønland okkupert av Norge i 1931. Men det viktigste for forfatterne, de geopolitiske forskerne Serafima Andreeva og Erdem Lamazhapov ved Fridtjof Nansens Institutt, er å fortelle historien om en nasjon på vei mot selvstendighet.

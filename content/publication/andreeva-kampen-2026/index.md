@@ -22,7 +22,7 @@ description: "Grønland har igjen verdens blikk rettet mot seg. I to hundre år 
 
 ## Recognition
 
-Purchased by Arts Council Norway (Kulturrådet) through its selective purchasing scheme for new Norwegian non-fiction (innkjøpsordningen for ny norsk sakprosa): 623 copies of the print edition and 150 e-book licences for Norwegian libraries (December 2026).
+Purchased by Arts Council Norway (Kulturrådet) through its selective purchasing scheme for new Norwegian non-fiction (innkjøpsordningen for ny norsk sakprosa): 623 copies of the print edition and 150 e-book licences for Norwegian libraries (November 2026).
 
 ## Reviews
 

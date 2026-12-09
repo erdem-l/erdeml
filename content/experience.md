@@ -46,6 +46,10 @@ forthcoming:
   - "“Icebreakers as status symbols: US icebreaker acquisition and great power status seeking in the polar regions”, book chapter (forthcoming)."
 
 awards:
+  - period: 2026
+    title: Åsgard Mobility Programme, Institut français de Norvège (IFN); hosted by the University of London Institute in Paris (ULIP) and the Malaurie Institute, UVSQ
+  - period: 2025
+    title: CNARC Fellowship, China-Nordic Arctic Research Center; hosted by the Center for Polar and Ocean Studies, Tongji University, Shanghai
   - period: 2013
     title: Excellent Semester Report Award, Seoul National University
 
